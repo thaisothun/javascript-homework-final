@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Gallary</title>
+    <script src = "js/script.js"></script> 
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body onload="focusItem()">
+    <h1>Photo Gallary</h1>
+    <div class="display" id="display">
+        <p>Hover over an image below to display here</p>
+        <img src="img/noPreview.jpg" alt="No Preview Photo">
+    </div>
+
+    <div class="preview">
+        <img class="photo" src="img/angkorWatSunRise.jpg" alt="Angkor Wat Sunrise" onmouseover="viewPhoto(this)" onmouseout="returnNoPreview(this)" onfocus="viewPhoto(this)" onblur="returnNoPreview(this)">
+        <img class="photo" src="img/banteaySrei.jpg" alt="Banteay Srei Temple, Siem Reap" onmouseover="viewPhoto(this)" onmouseout="returnNoPreview(this)" onfocus="viewPhoto(this)" onblur="returnNoPreview(this)">
+        <img class="photo" src="img/bayon.jpg" alt="Bayon Temple, Siem Reap" onmouseover="viewPhoto(this)" onfocus="viewPhoto(this)" onblur="returnNoPreview(this)">
+        <img class="photo" src="img/kohRong.jpg" alt="Koh Rong Island Sihanoukville" onmouseover="viewPhoto(this)" onmouseout="returnNoPreview(this)" onfocus="viewPhoto(this)" onblur="returnNoPreview(this)">
+        <img class="photo" src="img/royalPalacePhnomPenh.jpg" alt="Royal Palace Phnom Penh" onmouseover="viewPhoto(this)" onmouseout="returnNoPreview(this)" onfocus="viewPhoto(this)" onblur="returnNoPreview(this)">
+        <img class="photo" src="img/tonléSapLake.jpg" alt="Tonlé Sap Lake, Cambodia" onmouseover="viewPhoto(this)" onmouseout="returnNoPreview(this)" onfocus="viewPhoto(this)" onblur="returnNoPreview(this)">
+    </div>
+</body>
+</html>
